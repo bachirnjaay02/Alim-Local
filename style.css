@@ -1,0 +1,302 @@
+:root {
+  --yellow: #FFDE00;
+  --green: #00853F;
+  --red: #CE1126;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #f7f7f7;
+  color: #222;
+}
+
+header {
+  background: var(--green);
+  color: #fff;
+  padding: 0;
+}
+
+.logo-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+.logo {
+  height: 60px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration:underline;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--yellow);
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background-color: #47785d;
+}
+
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  color: var(--yellow);
+  text-shadow: 1px 1px 8px #222;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin: 8px 0;
+  text-shadow: 1px 1px 8px #222;
+}
+
+.a-propos {
+  background: #faf773;
+  padding: 40px 0;
+}
+
+.a-propos-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 30px;
+  padding: 0 20px;
+}
+
+.a-propos-img {
+  width: 320px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.a-propos-content > div {
+  flex: 1;
+  min-width: 250px;
+}
+
+.produits-accueil, .produits-page {
+  background: #fdfcfc;
+  padding: 40px 0;
+}
+
+.produits-accueil h2, .produits-page h2 {
+  text-align: center;
+  color: var(--green);
+  margin-bottom: 30px;
+}
+
+.grille-produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.carte-produit {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  text-align: center;
+  padding: 18px 10px 20px 10px;
+  transition: box-shadow 0.2s;
+}
+
+.carte-produit:hover {
+  box-shadow: 0 4px 16px rgba(206,17,38,0.15);
+}
+
+.carte-produit img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.carte-produit h3 {
+  margin: 15px 0 5px 0;
+  color: var(--red);
+}
+
+.carte-produit .prix {
+  display: block;
+  font-size: 1.1em;
+  color: var(--green);
+  margin: 10px 0;
+}
+
+.btn-senegal {
+  background-color: var(--green);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1em;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.btn-senegal:hover {
+  background-color: var(--red);
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 18px 0 0 0;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px 10px 20px;
+}
+
+.reseaux {
+  display: flex;
+  gap: 10px;
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  filter: grayscale(0.2);
+}
+
+.copyright {
+  background: #111;
+  color: #f7f8f7;
+  padding: 8px 0;
+  font-size: 0.95em;
+}
+
+.contact-section {
+  background: #d8f9c1;
+  padding: 40px 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+h2{
+    text-align: center;
+}
+
+.form-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.form-contact label {
+  font-weight: bold;
+}
+
+.form-contact input, .form-contact textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+.appel-direct {
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+@media (max-width: 1100px) {
+  .logo-nav, .footer-content, .a-propos-content {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 900px) {
+  .a-propos-content, .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .a-propos-img {
+    margin-bottom: 20px;
+    width: 90vw;
+    max-width: 350px;
+  }
+  .grille-produits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .logo-nav {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .hero {
+    flex-direction: column;
+    padding: 0;
+  }
+  .hero-img {
+    max-height: 180px;
+  }
+  .hero-text {
+    position: static;
+    transform: none;
+    width: 100%;
+    padding: 10px 0;
+    font-size: 1em;
+  }
+  .a-propos-img {
+    width: 100%;
+    max-width: 300px;
+  }
+  .grille-produits {
+    grid-template-columns: 1fr;
+  }
+  .footer-content {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 5px 10px 5px;
+  }
+  .contact-section {
+    padding: 20px 5px;
+    max-width: 98vw;
+  }
+}
+
+@media (max-width: 400px) {
+  .logo {
+    height: 40px;
+  }
+  .hero h1 {
+    font-size: 1.2em;
+  }
+  .carte-produit img {
+    height: 90px;
+  }
+}
